@@ -13,6 +13,18 @@ import OpenBookSVG from "@/assets/open-book.svg";
 import TabBannerPNG from "@/assets/tab-banner.png";
 import WavePNG from "@/assets/wave.png";
 
+// Sample Book Covers
+import CleanCode from "@/assets/covers/clean-code.jpg";
+import JavaScriptDefinitive from "@/assets/covers/javascript-the-definitive-guide.jpg";
+import BraveNewWorld from "@/assets/covers/brave-new-world.jpg";
+import RichDadPoorDad from "@/assets/covers/rich-dad-poor-dad.jpg";
+import DeepWork from "@/assets/covers/deep-work.jpg";
+import HowToWinFriends from "@/assets/covers/how-to-win-friends-and-influence-people.jpg";
+import PowerOfHabit from "@/assets/covers/the-power-of-habit.jpg";
+import AtomicHabits from "@/assets/covers/atomic-habits.jpg";
+import TheCourageToBeDisliked from "@/assets/covers/the-courage-to-be-disliked.jpg";
+import NineteenEightyFour from "@/assets/covers/1984.jpg";
+
 export {
   BannerSVG,
   BookCoverSVG,
@@ -28,4 +40,14 @@ export {
   OpenBookSVG,
   TabBannerPNG,
   WavePNG,
+  CleanCode,
+  JavaScriptDefinitive,
+  BraveNewWorld,
+  RichDadPoorDad,
+  DeepWork,
+  HowToWinFriends,
+  PowerOfHabit,
+  AtomicHabits,
+  TheCourageToBeDisliked,
+  NineteenEightyFour,
 };

@@ -5,12 +5,10 @@ import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { usePathname } from "next/navigation";
-import { Show, SignInButton, UserButton } from "@clerk/nextjs";
+import { SignInButton, UserButton, useUser } from "@clerk/nextjs";
 
 export function Navbar() {
-  const user = {
-    firstName: "Adi",
-  };
+  const { isSignedIn, user } = useUser();
   const pathName = usePathname();
   return (
     <header className="fixed z-50 w-full bg-(--bg-primary)">
@@ -39,10 +37,7 @@ export function Navbar() {
           })}
 
           <div className="flex items-center gap-7.5">
-            <Show when="signed-out">
-              <SignInButton mode="modal" />
-            </Show>
-            <Show when="signed-in">
+            {isSignedIn ? (
               <div className="nav-user-link">
                 <UserButton />
                 {user?.firstName && (
@@ -51,7 +46,9 @@ export function Navbar() {
                   </Link>
                 )}
               </div>
-            </Show>
+            ) : (
+              <SignInButton mode="modal" />
+            )}
           </div>
         </nav>
       </div>

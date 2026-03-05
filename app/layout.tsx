@@ -28,12 +28,11 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-
   return (
     <html lang="en">
       <body className={`${ibmPlexSerif.variable} ${monaSans.variable} font-sans antialiased`}>
         <ClerkProvider>
-          <Navbar/>
+          <Navbar />
           {children}
         </ClerkProvider>
       </body>
