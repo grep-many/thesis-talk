@@ -1,25 +1,26 @@
-import { ClerkProvider } from '@clerk/nextjs';
-import type { Metadata } from 'next';
-import { IBM_Plex_Serif, Mona_Sans } from 'next/font/google';
-import './globals.css';
+import { ClerkProvider } from "@clerk/nextjs";
+import type { Metadata } from "next";
+import { IBM_Plex_Serif, Mona_Sans } from "next/font/google";
+import "./globals.css";
+import { Navbar } from "@/components";
 
 const ibmPlexSerif = IBM_Plex_Serif({
-  variable: '--font-ibm-plex-serif',
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  display: 'swap',
+  variable: "--font-ibm-plex-serif",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
 });
 
 const monaSans = Mona_Sans({
-  variable: '--font-mona-sans',
-  subsets: ['latin'],
-  display: 'swap',
+  variable: "--font-mona-sans",
+  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: 'ThesisTalk',
+  title: "ThesisTalk",
   description:
-    'Transform your books into interactive AI conversations. Upload PDFs, and chat with your book using voice.',
+    "Transform your books into interactive AI conversations. Upload PDFs, and chat with your book using voice.",
 };
 
 export default function RootLayout({
@@ -27,12 +28,14 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+
   return (
     <html lang="en">
-      <body
-        className={`${ibmPlexSerif.variable} ${monaSans.variable} font-sans antialiased`}
-      >
-        <ClerkProvider>{children}</ClerkProvider>
+      <body className={`${ibmPlexSerif.variable} ${monaSans.variable} font-sans antialiased`}>
+        <ClerkProvider>
+          <Navbar/>
+          {children}
+        </ClerkProvider>
       </body>
     </html>
   );
