@@ -1,7 +1,7 @@
 import { HeroSection, BookCard } from "@/components";
 import { sampleBooks } from "@/constants";
 
- const Page = async ({ searchParams }: { searchParams: Promise<{ query?: string }> }) => {
+const Page = async ({ searchParams }: { searchParams: Promise<{ query?: string }> }) => {
   const { query } = await searchParams;
 
   // const bookResults = await getAllBooks(query);
@@ -30,6 +30,6 @@ import { sampleBooks } from "@/constants";
       </div>
     </main>
   );
- };
+};
 
- export default Page
+export default Page;

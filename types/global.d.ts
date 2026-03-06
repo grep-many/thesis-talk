@@ -11,6 +11,17 @@ import { StaticImageData } from "next/image";
 // ============================================
 
 declare global {
+  import { Document, Types } from "mongoose";
+  import { ReactNode } from "react";
+  import { Control, FieldPath, FieldValues } from "react-hook-form";
+  import { LucideIcon } from "lucide-react";
+  import z from "zod";
+  import { UploadSchema } from "@/lib/zod";
+
+  // ============================================
+  // DATABASE MODELS
+  // ============================================
+
   interface IBook extends Document {
     _id: string;
     clerkId: string;
@@ -79,7 +90,7 @@ declare global {
   interface BookCardProps {
     title: string;
     author: string;
-    coverURL: StaticImageData;
+    coverURL: string;
     slug: string;
   }
 
@@ -117,5 +128,28 @@ declare global {
     icon: LucideIcon;
     placeholder: string;
     hint: string;
+  }
+  import { PLANS, PlanType } from "@/lib/subscription-constants";
+
+  interface SessionCheckResult {
+    allowed: boolean;
+    currentCount: number;
+    limit: number;
+    plan: PlanType;
+    maxDurationMinutes: number;
+    error?: string;
+  }
+
+  interface StartSessionResult {
+    success: boolean;
+    sessionId?: string;
+    maxDurationMinutes?: number;
+    error?: string;
+    isBillingError?: boolean;
+  }
+
+  interface EndSessionResult {
+    success: boolean;
+    error?: string;
   }
 }

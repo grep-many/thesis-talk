@@ -13,3 +13,4 @@ export * from "./vapi";
 export * from "./sample";
 export * from "./voice";
 export * from "./file";
+export * from "./subscription";

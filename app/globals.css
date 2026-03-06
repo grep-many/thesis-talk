@@ -175,6 +175,10 @@
   button {
     @apply cursor-pointer;
   }
+
+  ::selection{
+    @apply text-white bg-amber-900;
+  }
 }
 
 @layer utilities {
