@@ -5,3 +5,5 @@ export * from "./upload-form";
 export * from "./file-uploader";
 export * from "./loading-overlay";
 export * from "./voice-selector";
+export * from "./vapi-controls";
+export * from "./transcript";
