@@ -90,7 +90,7 @@ declare global {
   interface BookCardProps {
     title: string;
     author: string;
-    coverURL: string;
+    coverURL: StaticImageData;
     slug: string;
   }
 

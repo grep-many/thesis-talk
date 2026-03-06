@@ -1,13 +1,13 @@
 "use client";
 
+import { Transcript } from "@/components";
+import { useVapi } from "@/hooks";
 import { Mic, MicOff } from "lucide-react";
-import {useVapi }from "@/hooks";
 import Image from "next/image";
-import {Transcript} from "@/components";
 import { toast } from "sonner";
-
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
+import { BookPNG } from "@/assets";
 
 export const VapiControls = ({ book }: { book: IBook }) => {
   const {
@@ -44,6 +44,8 @@ export const VapiControls = ({ book }: { book: IBook }) => {
     return `${mins}:${secs.toString().padStart(2, "0")}`;
   };
 
+  console.log("[mounted]");
+
   const getStatusDisplay = () => {
     switch (status) {
       case "connecting":
@@ -70,12 +72,13 @@ export const VapiControls = ({ book }: { book: IBook }) => {
         <div className="vapi-header-card">
           <div className="vapi-cover-wrapper">
             <Image
-              src={book.coverURL || "/images/book-placeholder.png"}
+              src={book.coverURL || BookPNG}
               alt={book.title}
               width={120}
               height={180}
               className="vapi-cover-image h-auto! w-30!"
               priority
+              unoptimized
             />
             <div className="vapi-mic-wrapper relative">
               {isActive && (status === "speaking" || status === "thinking") && (

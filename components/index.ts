@@ -7,3 +7,4 @@ export * from "./loading-overlay";
 export * from "./voice-selector";
 export * from "./vapi-controls";
 export * from "./transcript";
+export * from "./search";

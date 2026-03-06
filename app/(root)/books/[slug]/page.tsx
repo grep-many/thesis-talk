@@ -1,16 +1,11 @@
 import { auth } from "@clerk/nextjs/server";
 import { redirect } from "next/navigation";
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, MicOff, Mic } from "lucide-react";
+import { ArrowLeft, Mic } from "lucide-react";
 import { getBookBySlug } from "@/actions";
-import {VapiControls} from "@/components";
+import { VapiControls } from "@/components";
 
-export default async function BookDetailsPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+export default async function BookDetailsPage({ params }: { params: Promise<{ slug: string }> }) {
   const { userId } = await auth();
 
   if (!userId) {
