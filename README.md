@@ -257,14 +257,14 @@ npm run lint
 
 Environment variables are defined in `.env.example`:
 
-| Variable | Description | Required |
-| --- | --- | --- |
-| `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` | Clerk publishable key | Yes |
-| `CLERK_SECRET_KEY` | Clerk secret key | Yes |
-| `NEXT_PUBLIC_ASSISTANT_ID` | Vapi assistant ID | Yes |
-| `NEXT_PUBLIC_VAPI_API_KEY` | Vapi public API key | Yes |
-| `BLOB_READ_WRITE_TOKEN` | Vercel Blob read/write token | Yes |
-| `MONGODB_URI` | MongoDB connection string | Yes |
+| Variable                            | Description                  | Required |
+| ----------------------------------- | ---------------------------- | -------- |
+| `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` | Clerk publishable key        | Yes      |
+| `CLERK_SECRET_KEY`                  | Clerk secret key             | Yes      |
+| `NEXT_PUBLIC_ASSISTANT_ID`          | Vapi assistant ID            | Yes      |
+| `NEXT_PUBLIC_VAPI_API_KEY`          | Vapi public API key          | Yes      |
+| `BLOB_READ_WRITE_TOKEN`             | Vercel Blob read/write token | Yes      |
+| `MONGODB_URI`                       | MongoDB connection string    | Yes      |
 
 ---
 
@@ -298,4 +298,4 @@ Environment variables are defined in `.env.example`:
 
 # License
 
-Unspecified (the `LICENSE` file is present but empty).
+MIT License. See [![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F.svg)](./LICENSE).
